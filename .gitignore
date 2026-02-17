@@ -1,0 +1,11 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Sensitive files
+key.json
+*.json
+
+# OS files
+.DS_Store
